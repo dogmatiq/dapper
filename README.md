@@ -1,13 +1,16 @@
 <div align="center">
 
-# Dapper
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dogmatiq.io/res/img/dynamic/repo/dapper/banner/dark.svg">
+  <img alt="Dogmatiq dapper" src="https://dogmatiq.io/res/img/dynamic/repo/dapper/banner/light.svg" height="44">
+</picture>
 
 Dapper is a pretty-printer for Go values.
 
-[![Documentation](https://img.shields.io/badge/go.dev-documentation-007d9c?&style=for-the-badge)](https://pkg.go.dev/github.com/dogmatiq/dapper)
-[![Latest Version](https://img.shields.io/github/tag/dogmatiq/dapper.svg?&style=for-the-badge&label=semver)](https://github.com/dogmatiq/dapper/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/dogmatiq/dapper/ci.yml?style=for-the-badge&branch=main)](https://github.com/dogmatiq/dapper/actions/workflows/ci.yml)
-[![Code Coverage](https://img.shields.io/codecov/c/github/dogmatiq/dapper/main.svg?style=for-the-badge)](https://codecov.io/github/dogmatiq/dapper)
+[![API reference](https://dogmatiq.io/res/img/dynamic/repo/dapper/badge/docs.svg)](https://pkg.go.dev/github.com/dogmatiq/dapper)
+[![Latest version](https://dogmatiq.io/res/img/dynamic/repo/dapper/badge/semver.svg)](https://github.com/dogmatiq/dapper/releases)
+[![Build status](https://dogmatiq.io/res/img/dynamic/repo/dapper/badge/build.svg)](https://github.com/dogmatiq/dapper/actions/workflows/ci.yml)
+[![Code coverage](https://dogmatiq.io/res/img/dynamic/repo/dapper/badge/coverage.svg)](https://codecov.io/github/dogmatiq/dapper)
 
 </div>
 
